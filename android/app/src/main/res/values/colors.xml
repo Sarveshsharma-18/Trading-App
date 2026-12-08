@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors AppTheme.light()'s page colour in lib/core/app_theme.dart. -->
+    <color name="launch_background">#EFF2F7</color>
+</resources>

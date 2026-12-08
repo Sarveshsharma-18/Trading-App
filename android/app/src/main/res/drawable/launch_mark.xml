@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launch mark: a rising chart with one pullback, matching the iOS
+     LaunchImage. Kept as a vector so it stays crisp at every density. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+    <path
+        android:pathData="M24,124 L62,84 L90,104 L115.17,66.84"
+        android:strokeColor="#00C853"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M132,42 L129.49,81.37 L96.37,58.93 Z"
+        android:fillColor="#00C853" />
+</vector>
